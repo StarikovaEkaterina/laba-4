@@ -9,7 +9,7 @@ from aiogram.types import Message, ReplyKeyboardMarkup, KeyboardButton, ReplyKey
 from aiogram.filters import Command
 
 
-BOT_TOKEN = "8519709183:AAH5mEQy72ql4lFcrR85-qg9bUYt5g6_Jjs"
+BOT_TOKEN = ""
 USERS_FILE = "users.json"
 
 logging.basicConfig(level=logging.INFO)
